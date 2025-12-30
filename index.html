@@ -1,0 +1,439 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2487.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #6d6d6d; -webkit-text-stroke: #6d6d6d; background-color: #ecf1f7}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #6b0001; -webkit-text-stroke: #6b0001; background-color: #ecf1f7}
+    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #fb0007; -webkit-text-stroke: #fb0007; background-color: #ecf1f7}
+    p.p4 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #0000ff; -webkit-text-stroke: #0000ff; background-color: #ecf1f7}
+    p.p5 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; -webkit-text-stroke: #000000; background-color: #ecf1f7}
+    p.p6 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #093c94; -webkit-text-stroke: #093c94; background-color: #ecf1f7}
+    p.p7 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #4d5055; -webkit-text-stroke: #4d5055; background-color: #ecf1f7}
+    p.p8 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #18702b; -webkit-text-stroke: #18702b; background-color: #ecf1f7}
+    p.p9 {margin: 0.0px 0.0px 10.7px 0.0px; font: 16.0px Helvetica; -webkit-text-stroke: #000000}
+    span.s1 {font-kerning: none}
+    span.s2 {font-kerning: none; color: #fb0007; -webkit-text-stroke: 0px #fb0007}
+    span.s3 {font-kerning: none; color: #2a2a2a; -webkit-text-stroke: 0px #2a2a2a}
+    span.s4 {font-kerning: none; color: #000000; -webkit-text-stroke: 0px #000000}
+    span.s5 {font-kerning: none; color: #0000ff; -webkit-text-stroke: 0px #0000ff}
+    span.s6 {font-kerning: none; color: #6b0001; -webkit-text-stroke: 0px #6b0001}
+    span.s7 {font-kerning: none; color: #093c94; -webkit-text-stroke: 0px #093c94}
+    span.s8 {font-kerning: none; color: #137646; -webkit-text-stroke: 0px #137646}
+    span.s9 {font-kerning: none; color: #18702b; -webkit-text-stroke: 0px #18702b}
+    span.s10 {font-kerning: none; color: #6f0ec3; -webkit-text-stroke: 0px #6f0ec3}
+    span.s11 {font-kerning: none; color: #0e6e6d; -webkit-text-stroke: 0px #0e6e6d}
+    span.s12 {font-kerning: none; color: #a4450b; -webkit-text-stroke: 0px #a4450b}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">&lt;!DOCTYPE</span><span class="s2"> html</span><span class="s1">&gt;</span></p>
+<p class="p2"><span class="s3">&lt;</span><span class="s1">html</span><span class="s4"> </span><span class="s2">lang</span><span class="s3">=</span><span class="s5">"en"</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s3">&lt;</span><span class="s1">head</span><span class="s3">&gt;</span></p>
+<p class="p3"><span class="s4">    </span><span class="s3">&lt;</span><span class="s6">meta</span><span class="s4"> </span><span class="s1">charset</span><span class="s3">=</span><span class="s5">"UTF-8"</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s4">    </span><span class="s3">&lt;</span><span class="s6">meta</span><span class="s4"> </span><span class="s2">name</span><span class="s3">=</span><span class="s1">"viewport"</span><span class="s4"> </span><span class="s2">content</span><span class="s3">=</span><span class="s1">"width=device-width, initial-scale=1.0"</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1">    </span><span class="s3">&lt;</span><span class="s6">title</span><span class="s3">&gt;</span><span class="s1">Chemistry Element Quiz</span><span class="s3">&lt;/</span><span class="s6">title</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s4">    </span><span class="s3">&lt;</span><span class="s1">style</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1">        </span><span class="s6">:root</span><span class="s1"> {</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">--bg-color:</span><span class="s1"> </span><span class="s7">#0f172a</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">--card-bg:</span><span class="s1"> </span><span class="s7">rgba(</span><span class="s8">255</span><span class="s1">, </span><span class="s8">255</span><span class="s1">, </span><span class="s8">255</span><span class="s1">, </span><span class="s8">0.05</span><span class="s7">)</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">--border-color:</span><span class="s1"> </span><span class="s7">rgba(</span><span class="s8">255</span><span class="s1">, </span><span class="s8">255</span><span class="s1">, </span><span class="s8">255</span><span class="s1">, </span><span class="s8">0.1</span><span class="s7">)</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">--text-main:</span><span class="s1"> </span><span class="s7">#e2e8f0</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">--text-dim:</span><span class="s1"> </span><span class="s7">#94a3b8</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">--accent-blue:</span><span class="s1"> </span><span class="s7">#3b82f6</span><span class="s1">;</span></p>
+<p class="p3"><span class="s4">            </span><span class="s1">--accent-blue-hover:</span><span class="s4"> </span><span class="s7">#60a5fa</span><span class="s4">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">--mg-color:</span><span class="s1"> </span><span class="s7">#f97316</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">--c-color:</span><span class="s1"> </span><span class="s7">#10b981</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">--ar-color:</span><span class="s1"> </span><span class="s7">#3b82f6</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">--au-color:</span><span class="s1"> </span><span class="s7">#eab308</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">        }</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p5"><span class="s1">        </span><span class="s6">*</span><span class="s1"> {</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">box-sizing:</span><span class="s1"> </span><span class="s7">border-box</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">margin:</span><span class="s1"> </span><span class="s8">0</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">padding:</span><span class="s1"> </span><span class="s8">0</span><span class="s1">;</span></p>
+<p class="p6"><span class="s4">            </span><span class="s2">font-family:</span><span class="s4"> </span><span class="s1">-apple-system</span><span class="s4">, </span><span class="s1">BlinkMacSystemFont</span><span class="s4">, </span><span class="s9">"Segoe UI"</span><span class="s4">, </span><span class="s1">Roboto</span><span class="s4">, </span><span class="s1">Helvetica</span><span class="s4">, </span><span class="s1">Arial</span><span class="s4">, </span><span class="s1">sans-serif</span><span class="s4">;</span></p>
+<p class="p5"><span class="s1">        }</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p5"><span class="s1">        </span><span class="s6">body</span><span class="s1"> {</span></p>
+<p class="p3"><span class="s4">            </span><span class="s1">background-color:</span><span class="s4"> </span><span class="s7">var(--bg-color)</span><span class="s4">;</span></p>
+<p class="p6"><span class="s4">            </span><span class="s2">color:</span><span class="s4"> </span><span class="s1">var(--text-main)</span><span class="s4">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">min-height:</span><span class="s1"> </span><span class="s8">100vh</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">display:</span><span class="s1"> </span><span class="s7">flex</span><span class="s1">;</span></p>
+<p class="p3"><span class="s4">            </span><span class="s1">justify-content:</span><span class="s4"> </span><span class="s7">center</span><span class="s4">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">padding:</span><span class="s1"> </span><span class="s8">10px</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">overflow-x:</span><span class="s1"> </span><span class="s7">hidden</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">        }</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p5"><span class="s1">        </span><span class="s6">#app</span><span class="s1"> {</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">width:</span><span class="s1"> </span><span class="s8">100%</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">max-width:</span><span class="s1"> </span><span class="s8">600px</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">margin-top:</span><span class="s1"> </span><span class="s8">10px</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">        }</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p7"><span class="s4">        </span><span class="s1">/* Views */</span></p>
+<p class="p5"><span class="s1">        </span><span class="s6">.view</span><span class="s1"> {</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">display:</span><span class="s1"> </span><span class="s7">none</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">animation:</span><span class="s1"> </span><span class="s7">fadeIn</span><span class="s1"> </span><span class="s8">0.4s</span><span class="s1"> </span><span class="s7">ease-out</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">        }</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p2"><span class="s4">        </span><span class="s1">.view.active</span><span class="s4"> {</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">display:</span><span class="s1"> </span><span class="s7">block</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">        }</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p5"><span class="s1">        </span><span class="s10">@keyframes</span><span class="s1"> </span><span class="s7">fadeIn</span><span class="s1"> {</span></p>
+<p class="p5"><span class="s1">            </span><span class="s7">from</span><span class="s1"> { </span><span class="s2">opacity:</span><span class="s1"> </span><span class="s8">0</span><span class="s1">; </span><span class="s2">transform:</span><span class="s1"> </span><span class="s7">translateY(</span><span class="s8">8px</span><span class="s7">)</span><span class="s1">; }</span></p>
+<p class="p5"><span class="s1">            </span><span class="s7">to</span><span class="s1"> { </span><span class="s2">opacity:</span><span class="s1"> </span><span class="s8">1</span><span class="s1">; </span><span class="s2">transform:</span><span class="s1"> </span><span class="s7">translateY(</span><span class="s8">0</span><span class="s7">)</span><span class="s1">; }</span></p>
+<p class="p5"><span class="s1">        }</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p7"><span class="s4">        </span><span class="s1">/* Typography */</span></p>
+<p class="p3"><span class="s4">        </span><span class="s6">h1</span><span class="s4"> { </span><span class="s1">font-size:</span><span class="s4"> </span><span class="s8">1.8rem</span><span class="s4">; </span><span class="s1">margin-bottom:</span><span class="s4"> </span><span class="s8">0.5rem</span><span class="s4">; </span><span class="s1">text-align:</span><span class="s4"> </span><span class="s7">center</span><span class="s4">; </span><span class="s1">color:</span><span class="s4"> </span><span class="s7">white</span><span class="s4">; }</span></p>
+<p class="p3"><span class="s4">        </span><span class="s6">h2</span><span class="s4"> { </span><span class="s1">font-size:</span><span class="s4"> </span><span class="s8">1.2rem</span><span class="s4">; </span><span class="s1">margin-bottom:</span><span class="s4"> </span><span class="s8">1.2rem</span><span class="s4">; </span><span class="s1">line-height:</span><span class="s4"> </span><span class="s8">1.4</span><span class="s4">; </span><span class="s1">color:</span><span class="s4"> </span><span class="s7">white</span><span class="s4">; }</span></p>
+<p class="p3"><span class="s4">        </span><span class="s6">.subtitle</span><span class="s4"> { </span><span class="s1">font-size:</span><span class="s4"> </span><span class="s8">0.65rem</span><span class="s4">; </span><span class="s1">text-transform:</span><span class="s4"> </span><span class="s7">uppercase</span><span class="s4">; </span><span class="s1">letter-spacing:</span><span class="s4"> </span><span class="s8">0.15rem</span><span class="s4">; </span><span class="s1">color:</span><span class="s4"> </span><span class="s7">#60a5fa99</span><span class="s4">; </span><span class="s1">text-align:</span><span class="s4"> </span><span class="s7">center</span><span class="s4">; </span><span class="s1">margin-bottom:</span><span class="s4"> </span><span class="s8">1.5rem</span><span class="s4">; }</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p7"><span class="s4">        </span><span class="s1">/* Components */</span></p>
+<p class="p5"><span class="s1">        </span><span class="s6">.card</span><span class="s1"> {</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">background:</span><span class="s1"> </span><span class="s7">var(--card-bg)</span><span class="s1">;</span></p>
+<p class="p6"><span class="s4">            </span><span class="s2">border:</span><span class="s4"> </span><span class="s8">1px</span><span class="s4"> </span><span class="s1">solid</span><span class="s4"> </span><span class="s1">var(--border-color)</span><span class="s4">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">padding:</span><span class="s1"> </span><span class="s8">1.25rem</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">border-radius:</span><span class="s1"> </span><span class="s8">1.25rem</span><span class="s1">;</span></p>
+<p class="p3"><span class="s4">            </span><span class="s1">backdrop-filter:</span><span class="s4"> </span><span class="s7">blur(</span><span class="s8">10px</span><span class="s7">)</span><span class="s4">;</span></p>
+<p class="p5"><span class="s1">        }</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p5"><span class="s1">        </span><span class="s6">input</span><span class="s1"> {</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">width:</span><span class="s1"> </span><span class="s8">100%</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">padding:</span><span class="s1"> </span><span class="s8">0.8rem</span><span class="s1"> </span><span class="s8">1rem</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">background:</span><span class="s1"> </span><span class="s7">rgba(</span><span class="s8">255</span><span class="s1">, </span><span class="s8">255</span><span class="s1">, </span><span class="s8">255</span><span class="s1">, </span><span class="s8">0.05</span><span class="s7">)</span><span class="s1">;</span></p>
+<p class="p6"><span class="s4">            </span><span class="s2">border:</span><span class="s4"> </span><span class="s8">1px</span><span class="s4"> </span><span class="s1">solid</span><span class="s4"> </span><span class="s1">var(--border-color)</span><span class="s4">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">border-radius:</span><span class="s1"> </span><span class="s8">0.75rem</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">color:</span><span class="s1"> </span><span class="s7">white</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">outline:</span><span class="s1"> </span><span class="s7">none</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">transition:</span><span class="s1"> </span><span class="s7">border-color</span><span class="s1"> </span><span class="s8">0.2s</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">margin-bottom:</span><span class="s1"> </span><span class="s8">1rem</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">font-size:</span><span class="s1"> </span><span class="s8">1rem</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">        }</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p6"><span class="s4">        </span><span class="s6">input:focus</span><span class="s4"> { </span><span class="s2">border-color:</span><span class="s4"> </span><span class="s1">var(--accent-blue)</span><span class="s4">; }</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p5"><span class="s1">        </span><span class="s6">button</span><span class="s1"> {</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">width:</span><span class="s1"> </span><span class="s8">100%</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">padding:</span><span class="s1"> </span><span class="s8">0.9rem</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">border-radius:</span><span class="s1"> </span><span class="s8">0.75rem</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">border:</span><span class="s1"> </span><span class="s7">none</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">font-weight:</span><span class="s1"> </span><span class="s7">bold</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">cursor:</span><span class="s1"> </span><span class="s7">pointer</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">transition:</span><span class="s1"> </span><span class="s7">all</span><span class="s1"> </span><span class="s8">0.2s</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">font-size:</span><span class="s1"> </span><span class="s8">1rem</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">        }</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p6"><span class="s4">        </span><span class="s6">.btn-primary</span><span class="s4"> { </span><span class="s2">background:</span><span class="s4"> </span><span class="s1">var(--accent-blue)</span><span class="s4">; </span><span class="s2">color:</span><span class="s4"> </span><span class="s1">#0f172a</span><span class="s4">; }</span></p>
+<p class="p2"><span class="s4">        </span><span class="s1">.btn-primary:hover:not</span><span class="s4">(</span><span class="s1">:disabled</span><span class="s4">) { </span><span class="s2">background:</span><span class="s4"> </span><span class="s7">var(--accent-blue-hover)</span><span class="s4">; }</span></p>
+<p class="p2"><span class="s4">        </span><span class="s1">.btn-primary:disabled</span><span class="s4"> { </span><span class="s2">opacity:</span><span class="s4"> </span><span class="s8">0.4</span><span class="s4">; </span><span class="s2">cursor:</span><span class="s4"> </span><span class="s7">not-allowed</span><span class="s4">; }</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p2"><span class="s4">        </span><span class="s1">.option-btn</span><span class="s4"> {</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">background:</span><span class="s1"> </span><span class="s7">var(--card-bg)</span><span class="s1">;</span></p>
+<p class="p6"><span class="s4">            </span><span class="s2">border:</span><span class="s4"> </span><span class="s8">1px</span><span class="s4"> </span><span class="s1">solid</span><span class="s4"> </span><span class="s1">var(--border-color)</span><span class="s4">;</span></p>
+<p class="p6"><span class="s4">            </span><span class="s2">color:</span><span class="s4"> </span><span class="s1">var(--text-dim)</span><span class="s4">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">text-align:</span><span class="s1"> </span><span class="s7">left</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">margin-bottom:</span><span class="s1"> </span><span class="s8">0.75rem</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">font-weight:</span><span class="s1"> </span><span class="s7">normal</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">        }</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p2"><span class="s4">        </span><span class="s1">.option-btn:hover</span><span class="s4"> {</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">background:</span><span class="s1"> </span><span class="s7">rgba(</span><span class="s8">255</span><span class="s1">, </span><span class="s8">255</span><span class="s1">, </span><span class="s8">255</span><span class="s1">, </span><span class="s8">0.1</span><span class="s7">)</span><span class="s1">;</span></p>
+<p class="p6"><span class="s4">            </span><span class="s2">border-color:</span><span class="s4"> </span><span class="s1">var(--accent-blue)</span><span class="s4">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s2">color:</span><span class="s1"> </span><span class="s7">white</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">        }</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p7"><span class="s4">        </span><span class="s1">/* Dashboard UI */</span></p>
+<p class="p3"><span class="s4">        </span><span class="s6">.db-header</span><span class="s4"> { </span><span class="s1">display:</span><span class="s4"> </span><span class="s7">flex</span><span class="s4">; </span><span class="s1">justify-content:</span><span class="s4"> </span><span class="s7">space-between</span><span class="s4">; </span><span class="s1">align-items:</span><span class="s4"> </span><span class="s7">center</span><span class="s4">; </span><span class="s1">margin-bottom:</span><span class="s4"> </span><span class="s8">1rem</span><span class="s4">; }</span></p>
+<p class="p3"><span class="s4">        </span><span class="s6">.db-list</span><span class="s4"> { </span><span class="s1">max-height:</span><span class="s4"> </span><span class="s8">400px</span><span class="s4">; </span><span class="s1">overflow-y:</span><span class="s4"> </span><span class="s7">auto</span><span class="s4">; </span><span class="s1">margin-top:</span><span class="s4"> </span><span class="s8">1rem</span><span class="s4">; </span><span class="s1">border-top:</span><span class="s4"> </span><span class="s8">1px</span><span class="s4"> </span><span class="s7">solid</span><span class="s4"> </span><span class="s7">var(--border-color)</span><span class="s4">; </span><span class="s1">padding-top:</span><span class="s4"> </span><span class="s8">1rem</span><span class="s4">; }</span></p>
+<p class="p3"><span class="s4">        </span><span class="s6">.student-row</span><span class="s4"> { </span><span class="s1">background:</span><span class="s4"> </span><span class="s7">rgba(</span><span class="s8">255</span><span class="s4">,</span><span class="s8">255</span><span class="s4">,</span><span class="s8">255</span><span class="s4">,</span><span class="s8">0.03</span><span class="s7">)</span><span class="s4">; </span><span class="s1">padding:</span><span class="s4"> </span><span class="s8">1rem</span><span class="s4">; </span><span class="s1">border-radius:</span><span class="s4"> </span><span class="s8">0.75rem</span><span class="s4">; </span><span class="s1">margin-bottom:</span><span class="s4"> </span><span class="s8">0.5rem</span><span class="s4">; </span><span class="s1">border:</span><span class="s4"> </span><span class="s8">1px</span><span class="s4"> </span><span class="s7">solid</span><span class="s4"> </span><span class="s7">transparent</span><span class="s4">; }</span></p>
+<p class="p6"><span class="s4">        </span><span class="s6">.student-row:hover</span><span class="s4"> { </span><span class="s2">border-color:</span><span class="s4"> </span><span class="s1">var(--border-color)</span><span class="s4">; }</span></p>
+<p class="p3"><span class="s4">        </span><span class="s6">.student-meta</span><span class="s4"> { </span><span class="s1">display:</span><span class="s4"> </span><span class="s7">flex</span><span class="s4">; </span><span class="s1">justify-content:</span><span class="s4"> </span><span class="s7">space-between</span><span class="s4">; </span><span class="s1">font-size:</span><span class="s4"> </span><span class="s8">0.8rem</span><span class="s4">; </span><span class="s1">margin-bottom:</span><span class="s4"> </span><span class="s8">0.25rem</span><span class="s4">; }</span></p>
+<p class="p3"><span class="s4">        </span><span class="s6">.student-outcome</span><span class="s4"> { </span><span class="s1">font-size:</span><span class="s4"> </span><span class="s8">0.7rem</span><span class="s4">; </span><span class="s1">font-weight:</span><span class="s4"> </span><span class="s8">900</span><span class="s4">; </span><span class="s1">padding:</span><span class="s4"> </span><span class="s8">2px</span><span class="s4"> </span><span class="s8">8px</span><span class="s4">; </span><span class="s1">border-radius:</span><span class="s4"> </span><span class="s8">4px</span><span class="s4">; </span><span class="s1">text-transform:</span><span class="s4"> </span><span class="s7">uppercase</span><span class="s4">; }</span></p>
+<p class="p3"><span class="s4">        </span><span class="s6">.response-detail</span><span class="s4"> { </span><span class="s1">font-size:</span><span class="s4"> </span><span class="s8">0.75rem</span><span class="s4">; </span><span class="s1">color:</span><span class="s4"> </span><span class="s7">var(--text-dim)</span><span class="s4">; </span><span class="s1">margin-top:</span><span class="s4"> </span><span class="s8">0.5rem</span><span class="s4">; </span><span class="s1">padding-left:</span><span class="s4"> </span><span class="s8">10px</span><span class="s4">; </span><span class="s1">border-left:</span><span class="s4"> </span><span class="s8">2px</span><span class="s4"> </span><span class="s7">solid</span><span class="s4"> </span><span class="s7">var(--accent-blue)</span><span class="s4">; }</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p7"><span class="s4">        </span><span class="s1">/* Results */</span></p>
+<p class="p3"><span class="s4">        </span><span class="s6">.result-circle</span><span class="s4"> { </span><span class="s1">width:</span><span class="s4"> </span><span class="s8">80px</span><span class="s4">; </span><span class="s1">height:</span><span class="s4"> </span><span class="s8">80px</span><span class="s4">; </span><span class="s1">border-radius:</span><span class="s4"> </span><span class="s8">50%</span><span class="s4">; </span><span class="s1">margin:</span><span class="s4"> </span><span class="s8">0</span><span class="s4"> </span><span class="s7">auto</span><span class="s4"> </span><span class="s8">1.2rem</span><span class="s4">; </span><span class="s1">display:</span><span class="s4"> </span><span class="s7">flex</span><span class="s4">; </span><span class="s1">align-items:</span><span class="s4"> </span><span class="s7">center</span><span class="s4">; </span><span class="s1">justify-content:</span><span class="s4"> </span><span class="s7">center</span><span class="s4">; </span><span class="s1">font-size:</span><span class="s4"> </span><span class="s8">2rem</span><span class="s4">; </span><span class="s1">font-weight:</span><span class="s4"> </span><span class="s7">bold</span><span class="s4">; </span><span class="s1">color:</span><span class="s4"> </span><span class="s7">white</span><span class="s4">; </span><span class="s1">box-shadow:</span><span class="s4"> </span><span class="s8">0</span><span class="s4"> </span><span class="s8">8px</span><span class="s4"> </span><span class="s8">20px</span><span class="s4"> </span><span class="s7">rgba(</span><span class="s8">0</span><span class="s4">,</span><span class="s8">0</span><span class="s4">,</span><span class="s8">0</span><span class="s4">,</span><span class="s8">0.3</span><span class="s7">)</span><span class="s4">; }</span></p>
+<p class="p3"><span class="s4">        </span><span class="s6">.result-desc-box</span><span class="s4"> { </span><span class="s1">background:</span><span class="s4"> </span><span class="s7">var(--card-bg)</span><span class="s4">; </span><span class="s1">padding:</span><span class="s4"> </span><span class="s8">1.2rem</span><span class="s4">; </span><span class="s1">border-radius:</span><span class="s4"> </span><span class="s8">1.2rem</span><span class="s4">; </span><span class="s1">text-align:</span><span class="s4"> </span><span class="s7">left</span><span class="s4">; </span><span class="s1">margin-top:</span><span class="s4"> </span><span class="s8">1.5rem</span><span class="s4">; }</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p3"><span class="s4">        </span><span class="s6">.progress-bar</span><span class="s4"> { </span><span class="s1">width:</span><span class="s4"> </span><span class="s8">100%</span><span class="s4">; </span><span class="s1">height:</span><span class="s4"> </span><span class="s8">4px</span><span class="s4">; </span><span class="s1">background:</span><span class="s4"> </span><span class="s7">var(--border-color)</span><span class="s4">; </span><span class="s1">border-radius:</span><span class="s4"> </span><span class="s8">2px</span><span class="s4">; </span><span class="s1">overflow:</span><span class="s4"> </span><span class="s7">hidden</span><span class="s4">; </span><span class="s1">margin:</span><span class="s4"> </span><span class="s8">1rem</span><span class="s4"> </span><span class="s8">0</span><span class="s4">; }</span></p>
+<p class="p3"><span class="s4">        </span><span class="s6">.progress-fill</span><span class="s4"> { </span><span class="s1">height:</span><span class="s4"> </span><span class="s8">100%</span><span class="s4">; </span><span class="s1">background:</span><span class="s4"> </span><span class="s7">var(--accent-blue)</span><span class="s4">; </span><span class="s1">width:</span><span class="s4"> </span><span class="s8">0%</span><span class="s4">; </span><span class="s1">transition:</span><span class="s4"> </span><span class="s7">width</span><span class="s4"> </span><span class="s8">0.3s</span><span class="s4">; }</span></p>
+<p class="p5"><span class="s1">       </span></p>
+<p class="p3"><span class="s4">        </span><span class="s6">.footer-link</span><span class="s4"> { </span><span class="s1">text-align:</span><span class="s4"> </span><span class="s7">center</span><span class="s4">; </span><span class="s1">margin-top:</span><span class="s4"> </span><span class="s8">2rem</span><span class="s4">; </span><span class="s1">opacity:</span><span class="s4"> </span><span class="s8">0.3</span><span class="s4">; </span><span class="s1">font-size:</span><span class="s4"> </span><span class="s8">0.7rem</span><span class="s4">; </span><span class="s1">cursor:</span><span class="s4"> </span><span class="s7">pointer</span><span class="s4">; </span><span class="s1">transition:</span><span class="s4"> </span><span class="s7">opacity</span><span class="s4"> </span><span class="s8">0.2s</span><span class="s4">; </span><span class="s1">padding:</span><span class="s4"> </span><span class="s8">10px</span><span class="s4">; }</span></p>
+<p class="p2"><span class="s4">        </span><span class="s1">.footer-link:hover</span><span class="s4"> { </span><span class="s2">opacity:</span><span class="s4"> </span><span class="s8">1</span><span class="s4">; }</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p3"><span class="s4">        </span><span class="s6">.bg-mg</span><span class="s4"> { </span><span class="s1">background-color:</span><span class="s4"> </span><span class="s7">var(--mg-color)</span><span class="s4">; }</span></p>
+<p class="p3"><span class="s4">        </span><span class="s6">.bg-c</span><span class="s4"> { </span><span class="s1">background-color:</span><span class="s4"> </span><span class="s7">var(--c-color)</span><span class="s4">; }</span></p>
+<p class="p3"><span class="s4">        </span><span class="s6">.bg-ar</span><span class="s4"> { </span><span class="s1">background-color:</span><span class="s4"> </span><span class="s7">var(--ar-color)</span><span class="s4">; }</span></p>
+<p class="p3"><span class="s4">        </span><span class="s6">.bg-au</span><span class="s4"> { </span><span class="s1">background-color:</span><span class="s4"> </span><span class="s7">var(--au-color)</span><span class="s4">; }</span></p>
+<p class="p5"><span class="s1">        </span><span class="s6">.text-mg</span><span class="s1"> { </span><span class="s2">color:</span><span class="s1"> </span><span class="s7">var(--mg-color)</span><span class="s1">; }</span></p>
+<p class="p5"><span class="s1">        </span><span class="s6">.text-c</span><span class="s1"> { </span><span class="s2">color:</span><span class="s1"> </span><span class="s7">var(--c-color)</span><span class="s1">; }</span></p>
+<p class="p5"><span class="s1">        </span><span class="s6">.text-ar</span><span class="s1"> { </span><span class="s2">color:</span><span class="s1"> </span><span class="s7">var(--ar-color)</span><span class="s1">; }</span></p>
+<p class="p5"><span class="s1">        </span><span class="s6">.text-au</span><span class="s1"> { </span><span class="s2">color:</span><span class="s1"> </span><span class="s7">var(--au-color)</span><span class="s1">; }</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p5"><span class="s1">        @</span><span class="s6">media</span><span class="s1"> (</span><span class="s6">max-width:</span><span class="s1"> 480</span><span class="s6">px</span><span class="s1">) {</span></p>
+<p class="p5"><span class="s1">            h1 { </span><span class="s2">font-size:</span><span class="s1"> </span><span class="s8">1.5rem</span><span class="s1">; }</span></p>
+<p class="p5"><span class="s1">            </span><span class="s6">h2</span><span class="s1"> { </span><span class="s2">font-size:</span><span class="s1"> </span><span class="s8">1.1rem</span><span class="s1">; }</span></p>
+<p class="p5"><span class="s1">            </span><span class="s6">.card</span><span class="s1"> { </span><span class="s2">padding:</span><span class="s1"> </span><span class="s8">1rem</span><span class="s1">; }</span></p>
+<p class="p5"><span class="s1">        }</span></p>
+<p class="p2"><span class="s4">    </span><span class="s3">&lt;/</span><span class="s1">style</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s3">&lt;/</span><span class="s1">head</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s3">&lt;</span><span class="s1">body</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p5"><span class="s1">    </span><span class="s3">&lt;</span><span class="s6">div</span><span class="s1"> </span><span class="s2">id</span><span class="s3">=</span><span class="s5">"app"</span><span class="s3">&gt;</span></p>
+<p class="p7"><span class="s4">        </span><span class="s1">&lt;!-- Start View --&gt;</span></p>
+<p class="p4"><span class="s4">        </span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"view-start"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"view active"</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s3">&lt;</span><span class="s6">h1</span><span class="s3">&gt;</span><span class="s1">Chemistry Element</span><span class="s3">&lt;/</span><span class="s6">h1</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s3">&lt;</span><span class="s6">p</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"subtitle"</span><span class="s3">&gt;</span><span class="s1">Personality Sorting Lab</span><span class="s3">&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s3">&lt;</span><span class="s6">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"card"</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s4">                </span><span class="s3">&lt;</span><span class="s6">input</span><span class="s4"> </span><span class="s2">type</span><span class="s3">=</span><span class="s1">"text"</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"studentName"</span><span class="s4"> </span><span class="s2">placeholder</span><span class="s3">=</span><span class="s1">"Student Name"</span><span class="s4"> </span><span class="s2">oninput</span><span class="s3">=</span><span class="s1">"checkStartInputs()"</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s4">                </span><span class="s3">&lt;</span><span class="s6">input</span><span class="s4"> </span><span class="s2">type</span><span class="s3">=</span><span class="s1">"text"</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"studentClass"</span><span class="s4"> </span><span class="s2">placeholder</span><span class="s3">=</span><span class="s1">"Class Name"</span><span class="s4"> </span><span class="s2">oninput</span><span class="s3">=</span><span class="s1">"checkStartInputs()"</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1">                </span><span class="s3">&lt;</span><span class="s6">button</span><span class="s1"> </span><span class="s2">id</span><span class="s3">=</span><span class="s5">"startBtn"</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"btn-primary"</span><span class="s1"> </span><span class="s2">disabled</span><span class="s1"> </span><span class="s2">onclick</span><span class="s3">=</span><span class="s5">"startQuiz()"</span><span class="s3">&gt;</span><span class="s1">Enter Discovery Phase</span><span class="s3">&lt;/</span><span class="s6">button</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s4">            </span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"footer-link"</span><span class="s4"> </span><span class="s2">onclick</span><span class="s3">=</span><span class="s1">"switchView('view-auth')"</span><span class="s3">&gt;</span><span class="s4">Teacher Access (Admin)</span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1">        </span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p7"><span class="s4">        </span><span class="s1">&lt;!-- Auth View --&gt;</span></p>
+<p class="p4"><span class="s4">        </span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"view-auth"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"view"</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s3">&lt;</span><span class="s6">h2</span><span class="s1"> </span><span class="s2">style</span><span class="s3">=</span><span class="s5">"text-align:center"</span><span class="s3">&gt;</span><span class="s1">Teacher Portal</span><span class="s3">&lt;/</span><span class="s6">h2</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s3">&lt;</span><span class="s6">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"card"</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s4">                </span><span class="s3">&lt;</span><span class="s6">input</span><span class="s4"> </span><span class="s2">type</span><span class="s3">=</span><span class="s1">"password"</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"authCode"</span><span class="s4"> </span><span class="s2">placeholder</span><span class="s3">=</span><span class="s1">"Access Code"</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1">                </span><span class="s3">&lt;</span><span class="s6">button</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"btn-primary"</span><span class="s1"> </span><span class="s2">onclick</span><span class="s3">=</span><span class="s5">"checkAuth()"</span><span class="s3">&gt;</span><span class="s1">Unlock Database</span><span class="s3">&lt;/</span><span class="s6">button</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s4">                </span><span class="s3">&lt;</span><span class="s6">button</span><span class="s4"> </span><span class="s2">style</span><span class="s3">=</span><span class="s1">"background:none; color:gray; font-size:0.7rem; margin-top:1rem"</span><span class="s4"> </span><span class="s2">onclick</span><span class="s3">=</span><span class="s1">"switchView('view-start')"</span><span class="s3">&gt;</span><span class="s4">Back to Quiz</span><span class="s3">&lt;/</span><span class="s6">button</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1">        </span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p7"><span class="s4">        </span><span class="s1">&lt;!-- Dashboard View --&gt;</span></p>
+<p class="p4"><span class="s4">        </span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"view-dashboard"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"view"</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s3">&lt;</span><span class="s6">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"db-header"</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1">                </span><span class="s3">&lt;</span><span class="s6">h2</span><span class="s3">&gt;</span><span class="s1">Class Records</span><span class="s3">&lt;/</span><span class="s6">h2</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s4">                </span><span class="s3">&lt;</span><span class="s6">button</span><span class="s4"> </span><span class="s2">onclick</span><span class="s3">=</span><span class="s1">"downloadCSV()"</span><span class="s4"> </span><span class="s2">style</span><span class="s3">=</span><span class="s1">"width:auto; padding:0.4rem 0.8rem; font-size:0.7rem; background:rgba(255,255,255,0.1); color:white"</span><span class="s3">&gt;</span><span class="s4">Export CSV</span><span class="s3">&lt;/</span><span class="s6">button</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s3">&lt;</span><span class="s6">div</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"card"</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1">                </span><span class="s3">&lt;</span><span class="s6">div</span><span class="s1"> </span><span class="s2">id</span><span class="s3">=</span><span class="s5">"dbList"</span><span class="s1"> </span><span class="s2">class</span><span class="s3">=</span><span class="s5">"db-list"</span><span class="s3">&gt;&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s4">                </span><span class="s3">&lt;</span><span class="s6">button</span><span class="s4"> </span><span class="s2">style</span><span class="s3">=</span><span class="s1">"background:none; color:gray; font-size:0.7rem; margin-top:1rem"</span><span class="s4"> </span><span class="s2">onclick</span><span class="s3">=</span><span class="s1">"switchView('view-start')"</span><span class="s3">&gt;</span><span class="s4">Return Home</span><span class="s3">&lt;/</span><span class="s6">button</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1">        </span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p7"><span class="s4">        </span><span class="s1">&lt;!-- Quiz View --&gt;</span></p>
+<p class="p4"><span class="s4">        </span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"view-quiz"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"view"</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s4">            </span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"progress-bar"</span><span class="s3">&gt;&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"progressBarFill"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"progress-fill"</span><span class="s3">&gt;&lt;/</span><span class="s6">div</span><span class="s3">&gt;&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s3">&lt;</span><span class="s6">h2</span><span class="s1"> </span><span class="s2">id</span><span class="s3">=</span><span class="s5">"questionText"</span><span class="s3">&gt;</span><span class="s1">Initializing...</span><span class="s3">&lt;/</span><span class="s6">h2</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s4">            </span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"optionsContainer"</span><span class="s3">&gt;&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1">        </span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p7"><span class="s4">        </span><span class="s1">&lt;!-- Result View --&gt;</span></p>
+<p class="p4"><span class="s4">        </span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"view-result"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"view"</span><span class="s4"> </span><span class="s2">style</span><span class="s3">=</span><span class="s1">"text-align: center;"</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s4">            </span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"resultSymbol"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"result-circle"</span><span class="s3">&gt;&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s4">            </span><span class="s3">&lt;</span><span class="s6">h2</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"resultName"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"result-name"</span><span class="s3">&gt;&lt;/</span><span class="s6">h2</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s4">            </span><span class="s3">&lt;</span><span class="s6">p</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"resultPersona"</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"result-persona"</span><span class="s4"> </span><span class="s2">style</span><span class="s3">=</span><span class="s1">"opacity:0.7"</span><span class="s3">&gt;&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s4">            </span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"result-desc-box"</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s4">                </span><span class="s3">&lt;</span><span class="s6">p</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"resultDescription"</span><span class="s4"> </span><span class="s2">style</span><span class="s3">=</span><span class="s1">"color:#cbd5e1; font-style:italic; font-size:0.9rem; line-height:1.6;"</span><span class="s3">&gt;&lt;/</span><span class="s6">p</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s4">            </span><span class="s3">&lt;</span><span class="s6">button</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"btn-primary"</span><span class="s4"> </span><span class="s2">style</span><span class="s3">=</span><span class="s1">"margin-top:2rem; width:auto; padding-left:2rem; padding-right:2rem"</span><span class="s4"> </span><span class="s2">onclick</span><span class="s3">=</span><span class="s1">"location.reload()"</span><span class="s3">&gt;</span><span class="s4">Finish Session</span><span class="s3">&lt;/</span><span class="s6">button</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1">        </span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1">    </span><span class="s3">&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p7"><span class="s4">    </span><span class="s1">&lt;!-- Firebase SDKs --&gt;</span></p>
+<p class="p4"><span class="s4">    </span><span class="s3">&lt;</span><span class="s6">script</span><span class="s4"> </span><span class="s2">type</span><span class="s3">=</span><span class="s1">"module"</span><span class="s3">&gt;</span></p>
+<p class="p8"><span class="s4">        </span><span class="s10">import</span><span class="s4"> { initializeApp } </span><span class="s10">from</span><span class="s4"> </span><span class="s1">"https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js"</span><span class="s4">;</span></p>
+<p class="p5"><span class="s1">        </span><span class="s10">import</span><span class="s1"> { getAuth, signInAnonymously, onAuthStateChanged, signInWithCustomToken } </span><span class="s10">from</span><span class="s1"> </span><span class="s9">"https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js"</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">        </span><span class="s10">import</span><span class="s1"> { getFirestore, collection, addDoc, onSnapshot, query } </span><span class="s10">from</span><span class="s1"> </span><span class="s9">"https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js"</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p7"><span class="s4">        </span><span class="s1">// CONFIGURATION FOR GOOGLE SITES</span></p>
+<p class="p7"><span class="s4">        </span><span class="s1">// Note: The environment usually provides these, but we add a fallback check to prevent crashes on load.</span></p>
+<p class="p5"><span class="s1">        </span><span class="s10">const</span><span class="s1"> firebaseConfig = </span><span class="s10">typeof</span><span class="s1"> __firebase_config !== </span><span class="s9">'undefined'</span><span class="s1"> ? </span><span class="s11">JSON</span><span class="s1">.parse(__firebase_config) : { apiKey: </span><span class="s9">""</span><span class="s1"> };</span></p>
+<p class="p5"><span class="s1">        </span><span class="s10">const</span><span class="s1"> appId = </span><span class="s10">typeof</span><span class="s1"> __app_id !== </span><span class="s9">'undefined'</span><span class="s1"> ? __app_id : </span><span class="s9">'chemistry-element-quiz-site'</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p5"><span class="s1">        </span><span class="s10">if</span><span class="s1"> (firebaseConfig.apiKey) {</span></p>
+<p class="p5"><span class="s1">            </span><span class="s10">const</span><span class="s1"> app = initializeApp(firebaseConfig);</span></p>
+<p class="p5"><span class="s1">            </span><span class="s10">const</span><span class="s1"> auth = getAuth(app);</span></p>
+<p class="p5"><span class="s1">            </span><span class="s10">const</span><span class="s1"> db = getFirestore(app);</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p5"><span class="s1">            </span><span class="s10">let</span><span class="s1"> currentUser = </span><span class="s10">null</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s10">let</span><span class="s1"> unsubscribeRecords = </span><span class="s10">null</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p7"><span class="s4">            </span><span class="s1">// Auth Logic</span></p>
+<p class="p5"><span class="s1">            </span><span class="s10">const</span><span class="s1"> initAuth = </span><span class="s10">async</span><span class="s1"> () =&gt; {</span></p>
+<p class="p5"><span class="s1">                </span><span class="s10">try</span><span class="s1"> {</span></p>
+<p class="p5"><span class="s1">                    </span><span class="s10">if</span><span class="s1"> (</span><span class="s10">typeof</span><span class="s1"> __initial_auth_token !== </span><span class="s9">'undefined'</span><span class="s1"> &amp;&amp; __initial_auth_token) {</span></p>
+<p class="p5"><span class="s1">                        </span><span class="s10">await</span><span class="s1"> signInWithCustomToken(auth, __initial_auth_token);</span></p>
+<p class="p5"><span class="s1">                    } </span><span class="s10">else</span><span class="s1"> {</span></p>
+<p class="p5"><span class="s1">                        </span><span class="s10">await</span><span class="s1"> signInAnonymously(auth);</span></p>
+<p class="p5"><span class="s1">                    }</span></p>
+<p class="p5"><span class="s1">                } </span><span class="s10">catch</span><span class="s1"> (error) {</span></p>
+<p class="p5"><span class="s1">                    console.error(</span><span class="s9">"Auth failed. Check Firebase settings."</span><span class="s1">, error);</span></p>
+<p class="p5"><span class="s1">                }</span></p>
+<p class="p5"><span class="s1">            };</span></p>
+<p class="p5"><span class="s1">            initAuth();</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p5"><span class="s1">            onAuthStateChanged(auth, (user) =&gt; {</span></p>
+<p class="p5"><span class="s1">                currentUser = user;</span></p>
+<p class="p5"><span class="s1">            });</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p5"><span class="s1">            </span><span class="s10">const</span><span class="s1"> </span><span class="s11">QUESTIONS</span><span class="s1"> = [</span></p>
+<p class="p8"><span class="s4">                { text: </span><span class="s1">"A new topic like 'Redox Reactions' is announced. What's your first instinct?"</span><span class="s4">, options: [{ text: </span><span class="s1">"I want to see the color changes in a titration lab."</span><span class="s4">, type: </span><span class="s1">"Mg"</span><span class="s4"> }, { text: </span><span class="s1">"I wonder how this links back to earlier topics."</span><span class="s4">, type: </span><span class="s1">"C"</span><span class="s4"> }, { text: </span><span class="s1">"I'll make sure my definitions are perfect first."</span><span class="s4">, type: </span><span class="s1">"Ar"</span><span class="s4"> }, { text: </span><span class="s1">"I'll try a few practice equations to see the logic."</span><span class="s4">, type: </span><span class="s1">"Au"</span><span class="s4"> }] },</span></p>
+<p class="p8"><span class="s4">                { text: </span><span class="s1">"It's time to submit the Practical Report. How do you handle it?"</span><span class="s4">, options: [{ text: </span><span class="s1">"Done it immediately! Fresh in my head."</span><span class="s4">, type: </span><span class="s1">"Mg"</span><span class="s4"> }, { text: </span><span class="s1">"I've cross-referenced my results with my teammates."</span><span class="s4">, type: </span><span class="s1">"C"</span><span class="s4"> }, { text: </span><span class="s1">"I followed the checklist exactly as written."</span><span class="s4">, type: </span><span class="s1">"Ar"</span><span class="s4"> }, { text: </span><span class="s1">"I re-calculated the data twice for precision."</span><span class="s4">, type: </span><span class="s1">"Au"</span><span class="s4"> }] },</span></p>
+<p class="p8"><span class="s4">                { text: </span><span class="s1">"Your group is stuck on a difficult calculation. How do you help?"</span><span class="s4">, options: [{ text: </span><span class="s1">"Let's try a different method quickly!"</span><span class="s4">, type: </span><span class="s1">"Mg"</span><span class="s4"> }, { text: </span><span class="s1">"I'll draw a flow chart to visualize the steps."</span><span class="s4">, type: </span><span class="s1">"C"</span><span class="s4"> }, { text: </span><span class="s1">"I'll stay calm and read the question aloud."</span><span class="s4">, type: </span><span class="s1">"Ar"</span><span class="s4"> }, { text: </span><span class="s1">"I'll dig deep into the theory for the specific rule."</span><span class="s4">, type: </span><span class="s1">"Au"</span><span class="s4"> }] },</span></p>
+<p class="p8"><span class="s4">                { text: </span><span class="s1">"In the Chemistry Lab, you are most likely to be found:"</span><span class="s4">, options: [{ text: </span><span class="s1">"Handling the gas syringe or burner with confidence."</span><span class="s4">, type: </span><span class="s1">"Mg"</span><span class="s4"> }, { text: </span><span class="s1">"Recording everyone's observations neatly."</span><span class="s4">, type: </span><span class="s1">"C"</span><span class="s4"> }, { text: </span><span class="s1">"Setting up the apparatus exactly as shown."</span><span class="s4">, type: </span><span class="s1">"Ar"</span><span class="s4"> }, { text: </span><span class="s1">"Analyzing the residue to check if it matches theory."</span><span class="s4">, type: </span><span class="s1">"Au"</span><span class="s4"> }] },</span></p>
+<p class="p8"><span class="s4">                { text: </span><span class="s1">"What motivates you most in Science?"</span><span class="s4">, options: [{ text: </span><span class="s1">"Seeing things happen! Real-world reactions."</span><span class="s4">, type: </span><span class="s1">"Mg"</span><span class="s4"> }, { text: </span><span class="s1">"Understanding the system and how it fits together."</span><span class="s4">, type: </span><span class="s1">"C"</span><span class="s4"> }, { text: </span><span class="s1">"The satisfaction of clear, organized knowledge."</span><span class="s4">, type: </span><span class="s1">"Ar"</span><span class="s4"> }, { text: </span><span class="s1">"The pride in mastering a difficult concept."</span><span class="s4">, type: </span><span class="s1">"Au"</span><span class="s4"> }] }</span></p>
+<p class="p5"><span class="s1">            ];</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p5"><span class="s1">            </span><span class="s10">const</span><span class="s1"> </span><span class="s11">ELEMENTS</span><span class="s1"> = {</span></p>
+<p class="p8"><span class="s4">                </span><span class="s11">Mg</span><span class="s4">: { name: </span><span class="s1">"Magnesium"</span><span class="s4">, persona: </span><span class="s1">"The Active Catalyst"</span><span class="s4">, </span><span class="s10">symbol</span><span class="s4">: </span><span class="s1">"Mg"</span><span class="s4">, colorClass: </span><span class="s1">"bg-mg"</span><span class="s4">, textClass: </span><span class="s1">"text-mg"</span><span class="s4">, description: </span><span class="s1">"Reactive and hands-on, you bring intense energy to the lab. You learn best by doing and aren't afraid to take the lead in experiments."</span><span class="s4"> },</span></p>
+<p class="p8"><span class="s4">                </span><span class="s11">C</span><span class="s4">: { name: </span><span class="s1">"Carbon"</span><span class="s4">, persona: </span><span class="s1">"The Universal Backbone"</span><span class="s4">, </span><span class="s10">symbol</span><span class="s4">: </span><span class="s1">"C"</span><span class="s4">, colorClass: </span><span class="s1">"bg-c"</span><span class="s4">, textClass: </span><span class="s1">"text-c"</span><span class="s4">, description: </span><span class="s1">"You excel at linking different concepts together. Adaptable and resilient, you are essential for holding complex projects together."</span><span class="s4"> },</span></p>
+<p class="p8"><span class="s4">                </span><span class="s11">Ar</span><span class="s4">: { name: </span><span class="s1">"Argon"</span><span class="s4">, persona: </span><span class="s1">"The Noble Anchor"</span><span class="s4">, </span><span class="s10">symbol</span><span class="s4">: </span><span class="s1">"Ar"</span><span class="s4">, colorClass: </span><span class="s1">"bg-ar"</span><span class="s4">, textClass: </span><span class="s1">"text-ar"</span><span class="s4">, description: </span><span class="s1">"Calm and highly reliable. You provide stability, ensuring everything is done meticulously and safely."</span><span class="s4"> },</span></p>
+<p class="p8"><span class="s4">                </span><span class="s11">Au</span><span class="s4">: { name: </span><span class="s1">"Gold"</span><span class="s4">, persona: </span><span class="s1">"The Resilient Specialist"</span><span class="s4">, </span><span class="s10">symbol</span><span class="s4">: </span><span class="s1">"Au"</span><span class="s4">, colorClass: </span><span class="s1">"bg-au"</span><span class="s4">, textClass: </span><span class="s1">"text-au"</span><span class="s4">, description: </span><span class="s1">"You hold yourself to high academic standards. You appreciate theoretical purity and the beauty of a perfect calculation."</span><span class="s4"> }</span></p>
+<p class="p5"><span class="s1">            };</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p5"><span class="s1">            </span><span class="s10">let</span><span class="s1"> currentStep = </span><span class="s12">0</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s10">let</span><span class="s1"> scores = { </span><span class="s11">Mg</span><span class="s1">: </span><span class="s12">0</span><span class="s1">, </span><span class="s11">C</span><span class="s1">: </span><span class="s12">0</span><span class="s1">, </span><span class="s11">Ar</span><span class="s1">: </span><span class="s12">0</span><span class="s1">, </span><span class="s11">Au</span><span class="s1">: </span><span class="s12">0</span><span class="s1"> };</span></p>
+<p class="p5"><span class="s1">            </span><span class="s10">let</span><span class="s1"> responses = [];</span></p>
+<p class="p5"><span class="s1">            </span><span class="s10">let</span><span class="s1"> sName = </span><span class="s9">""</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s10">let</span><span class="s1"> sClass = </span><span class="s9">""</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">            </span><span class="s10">let</span><span class="s1"> classRecords = [];</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p5"><span class="s1">            window.checkStartInputs = </span><span class="s10">function</span><span class="s1">() {</span></p>
+<p class="p5"><span class="s1">                sName = document.getElementById(</span><span class="s9">'studentName'</span><span class="s1">).value.trim();</span></p>
+<p class="p5"><span class="s1">                sClass = document.getElementById(</span><span class="s9">'studentClass'</span><span class="s1">).value.trim();</span></p>
+<p class="p5"><span class="s1">                document.getElementById(</span><span class="s9">'startBtn'</span><span class="s1">).disabled = !(sName &amp;&amp; sClass);</span></p>
+<p class="p5"><span class="s1">            };</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p5"><span class="s1">            window.switchView = </span><span class="s10">function</span><span class="s1">(viewId) {</span></p>
+<p class="p5"><span class="s1">                document.querySelectorAll(</span><span class="s9">'.view'</span><span class="s1">).forEach(v =&gt; v.classList.remove(</span><span class="s9">'active'</span><span class="s1">));</span></p>
+<p class="p5"><span class="s1">                document.getElementById(viewId).classList.add(</span><span class="s9">'active'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1">                </span><span class="s10">if</span><span class="s1">(viewId === </span><span class="s9">'view-dashboard'</span><span class="s1">) renderDashboard();</span></p>
+<p class="p5"><span class="s1">                </span><span class="s10">else</span><span class="s1"> </span><span class="s10">if</span><span class="s1"> (unsubscribeRecords) {</span></p>
+<p class="p5"><span class="s1">                    unsubscribeRecords();</span></p>
+<p class="p5"><span class="s1">                    unsubscribeRecords = </span><span class="s10">null</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">                }</span></p>
+<p class="p7"><span class="s4">                </span><span class="s1">// Scroll to top on view change for mobile/iframe</span></p>
+<p class="p5"><span class="s1">                window.scrollTo(</span><span class="s12">0</span><span class="s1">, </span><span class="s12">0</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1">            };</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p5"><span class="s1">            window.checkAuth = </span><span class="s10">function</span><span class="s1">() {</span></p>
+<p class="p5"><span class="s1">                </span><span class="s10">if</span><span class="s1">(document.getElementById(</span><span class="s9">'authCode'</span><span class="s1">).value === </span><span class="s9">"I love chemistry"</span><span class="s1">) switchView(</span><span class="s9">'view-dashboard'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1">                </span><span class="s10">else</span><span class="s1"> { alert(</span><span class="s9">"Incorrect Code"</span><span class="s1">); document.getElementById(</span><span class="s9">'authCode'</span><span class="s1">).value = </span><span class="s9">""</span><span class="s1">; }</span></p>
+<p class="p5"><span class="s1">            };</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p5"><span class="s1">            window.startQuiz = </span><span class="s10">function</span><span class="s1">() {</span></p>
+<p class="p5"><span class="s1">                switchView(</span><span class="s9">'view-quiz'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1">                showQuestion();</span></p>
+<p class="p5"><span class="s1">            };</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p5"><span class="s1">            </span><span class="s10">function</span><span class="s1"> showQuestion() {</span></p>
+<p class="p5"><span class="s1">                </span><span class="s10">const</span><span class="s1"> q = </span><span class="s11">QUESTIONS</span><span class="s1">[currentStep];</span></p>
+<p class="p5"><span class="s1">                document.getElementById(</span><span class="s9">'questionText'</span><span class="s1">).innerText = q.text;</span></p>
+<p class="p5"><span class="s1">                document.getElementById(</span><span class="s9">'progressBarFill'</span><span class="s1">).style.width = </span><span class="s9">`</span><span class="s1">${((currentStep + </span><span class="s12">1</span><span class="s1">) / </span><span class="s12">5</span><span class="s1">) * </span><span class="s12">100</span><span class="s1">}</span><span class="s9">%`</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">                </span><span class="s10">const</span><span class="s1"> container = document.getElementById(</span><span class="s9">'optionsContainer'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1">                container.innerHTML = </span><span class="s9">''</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">                q.options.forEach(opt =&gt; {</span></p>
+<p class="p5"><span class="s1">                    </span><span class="s10">const</span><span class="s1"> b = document.createElement(</span><span class="s9">'button'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1">                    b.className = </span><span class="s9">'option-btn'</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">                    b.innerText = opt.text;</span></p>
+<p class="p5"><span class="s1">                    b.onclick = () =&gt; {</span></p>
+<p class="p5"><span class="s1">                        responses.push(opt.text);</span></p>
+<p class="p5"><span class="s1">                        scores[opt.type]++;</span></p>
+<p class="p5"><span class="s1">                        </span><span class="s10">if</span><span class="s1">(++currentStep &lt; </span><span class="s12">5</span><span class="s1">) showQuestion();</span></p>
+<p class="p5"><span class="s1">                        </span><span class="s10">else</span><span class="s1"> finalize();</span></p>
+<p class="p5"><span class="s1">                    };</span></p>
+<p class="p5"><span class="s1">                    container.appendChild(b);</span></p>
+<p class="p5"><span class="s1">                });</span></p>
+<p class="p5"><span class="s1">            }</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p5"><span class="s1">            </span><span class="s10">async</span><span class="s1"> </span><span class="s10">function</span><span class="s1"> finalize() {</span></p>
+<p class="p5"><span class="s1">                </span><span class="s10">const</span><span class="s1"> winner = </span><span class="s11">Object</span><span class="s1">.keys(scores).reduce((a, b) =&gt; scores[a] &gt; scores[b] ? a : b);</span></p>
+<p class="p5"><span class="s1">                </span><span class="s10">const</span><span class="s1"> entry = {</span></p>
+<p class="p5"><span class="s1">                    name: sName,</span></p>
+<p class="p5"><span class="s1">                    </span><span class="s10">class</span><span class="s1">: sClass,</span></p>
+<p class="p5"><span class="s1">                    outcome: winner,</span></p>
+<p class="p5"><span class="s1">                    responses: responses,</span></p>
+<p class="p5"><span class="s1">                    date: </span><span class="s10">new</span><span class="s1"> </span><span class="s11">Date</span><span class="s1">().toLocaleString(),</span></p>
+<p class="p5"><span class="s1">                    timestamp: </span><span class="s11">Date</span><span class="s1">.now()</span></p>
+<p class="p5"><span class="s1">                };</span></p>
+<p class="p5"><span class="s1">                </span></p>
+<p class="p5"><span class="s1">                </span><span class="s10">if</span><span class="s1"> (currentUser) {</span></p>
+<p class="p5"><span class="s1">                    </span><span class="s10">try</span><span class="s1"> {</span></p>
+<p class="p7"><span class="s4">                        </span><span class="s1">// Using the strict path requirement for Firestore</span></p>
+<p class="p5"><span class="s1">                        </span><span class="s10">await</span><span class="s1"> addDoc(collection(db, </span><span class="s9">'artifacts'</span><span class="s1">, appId, </span><span class="s9">'public'</span><span class="s1">, </span><span class="s9">'data'</span><span class="s1">, </span><span class="s9">'submissions'</span><span class="s1">), entry);</span></p>
+<p class="p5"><span class="s1">                    } </span><span class="s10">catch</span><span class="s1"> (e) {</span></p>
+<p class="p5"><span class="s1">                        console.error(</span><span class="s9">"Data capture failed"</span><span class="s1">, e);</span></p>
+<p class="p5"><span class="s1">                    }</span></p>
+<p class="p5"><span class="s1">                }</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p5"><span class="s1">                </span><span class="s10">const</span><span class="s1"> data = </span><span class="s11">ELEMENTS</span><span class="s1">[winner];</span></p>
+<p class="p5"><span class="s1">                document.getElementById(</span><span class="s9">'resultSymbol'</span><span class="s1">).innerText = data.</span><span class="s10">symbol</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">                document.getElementById(</span><span class="s9">'resultSymbol'</span><span class="s1">).className = </span><span class="s9">`result-circle </span><span class="s1">${data.colorClass}</span><span class="s9">`</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">                document.getElementById(</span><span class="s9">'resultName'</span><span class="s1">).innerText = data.name;</span></p>
+<p class="p5"><span class="s1">                document.getElementById(</span><span class="s9">'resultName'</span><span class="s1">).className = </span><span class="s9">`result-name </span><span class="s1">${data.textClass}</span><span class="s9">`</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">                document.getElementById(</span><span class="s9">'resultPersona'</span><span class="s1">).innerText = data.persona;</span></p>
+<p class="p5"><span class="s1">                document.getElementById(</span><span class="s9">'resultDescription'</span><span class="s1">).innerText = data.description;</span></p>
+<p class="p5"><span class="s1">                switchView(</span><span class="s9">'view-result'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1">            }</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p5"><span class="s1">            </span><span class="s10">function</span><span class="s1"> renderDashboard() {</span></p>
+<p class="p5"><span class="s1">                </span><span class="s10">if</span><span class="s1"> (!currentUser) </span><span class="s10">return</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p5"><span class="s1">                </span><span class="s10">const</span><span class="s1"> list = document.getElementById(</span><span class="s9">'dbList'</span><span class="s1">);</span></p>
+<p class="p8"><span class="s4">                list.innerHTML = </span><span class="s1">'&lt;p style="text-align:center; color:gray; padding: 20px;"&gt;Fetching records...&lt;/p&gt;'</span><span class="s4">;</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p5"><span class="s1">                </span><span class="s10">const</span><span class="s1"> q = query(collection(db, </span><span class="s9">'artifacts'</span><span class="s1">, appId, </span><span class="s9">'public'</span><span class="s1">, </span><span class="s9">'data'</span><span class="s1">, </span><span class="s9">'submissions'</span><span class="s1">));</span></p>
+<p class="p5"><span class="s1">               </span></p>
+<p class="p5"><span class="s1">                unsubscribeRecords = onSnapshot(q, (snapshot) =&gt; {</span></p>
+<p class="p5"><span class="s1">                    classRecords = snapshot.docs.map(doc =&gt; doc.data());</span></p>
+<p class="p5"><span class="s1">                    classRecords.sort((a, b) =&gt; b.timestamp - a.timestamp);</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p8"><span class="s4">                    list.innerHTML = classRecords.length ? </span><span class="s1">''</span><span class="s4"> : </span><span class="s1">'&lt;p style="text-align:center; color:gray; padding: 20px;"&gt;No records found yet.&lt;/p&gt;'</span><span class="s4">;</span></p>
+<p class="p5"><span class="s1">                    classRecords.forEach(res =&gt; {</span></p>
+<p class="p5"><span class="s1">                        </span><span class="s10">const</span><span class="s1"> row = document.createElement(</span><span class="s9">'div'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1">                        row.className = </span><span class="s9">'student-row'</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">                        row.innerHTML = </span><span class="s9">`</span></p>
+<p class="p8"><span class="s1">                            &lt;div class="student-meta"&gt;</span></p>
+<p class="p8"><span class="s1">                                &lt;span style="font-weight:bold; color:white"&gt;</span><span class="s4">${res.name}</span><span class="s1"> (</span><span class="s4">${res.</span><span class="s10">class</span><span class="s4">}</span><span class="s1">)&lt;/span&gt;</span></p>
+<p class="p8"><span class="s1">                                &lt;span class="student-outcome </span><span class="s4">${</span><span class="s11">ELEMENTS</span><span class="s4">[res.outcome].colorClass}</span><span class="s1">"&gt;</span><span class="s4">${res.outcome}</span><span class="s1">&lt;/span&gt;</span></p>
+<p class="p8"><span class="s1">                            &lt;/div&gt;</span></p>
+<p class="p8"><span class="s1">                            &lt;div style="font-size:0.6rem; color:gray; margin-bottom:8px"&gt;</span><span class="s4">${res.date}</span><span class="s1">&lt;/div&gt;</span></p>
+<p class="p8"><span class="s1">                            </span><span class="s4">${res.responses.map((r, i) =&gt; </span><span class="s1">`&lt;div class="response-detail"&gt;Q</span><span class="s4">${i+</span><span class="s12">1</span><span class="s4">}</span><span class="s1">: </span><span class="s4">${r}</span><span class="s1">&lt;/div&gt;`</span><span class="s4">).join(</span><span class="s1">''</span><span class="s4">)}</span></p>
+<p class="p8"><span class="s1">                        `</span><span class="s4">;</span></p>
+<p class="p5"><span class="s1">                        list.appendChild(row);</span></p>
+<p class="p5"><span class="s1">                    });</span></p>
+<p class="p5"><span class="s1">                }, (error) =&gt; {</span></p>
+<p class="p8"><span class="s4">                    list.innerHTML = </span><span class="s1">`&lt;p style="text-align:center; color:#ef4444; padding: 20px;"&gt;Database Error: </span><span class="s4">${error.message}</span><span class="s1">&lt;/p&gt;`</span><span class="s4">;</span></p>
+<p class="p5"><span class="s1">                });</span></p>
+<p class="p5"><span class="s1">            }</span></p>
+<p class="p5"><span class="s1"> </span></p>
+<p class="p5"><span class="s1">            window.downloadCSV = </span><span class="s10">function</span><span class="s1">() {</span></p>
+<p class="p5"><span class="s1">                </span><span class="s10">if</span><span class="s1">(!classRecords.length) </span><span class="s10">return</span><span class="s1"> alert(</span><span class="s9">"No data to export"</span><span class="s1">);</span></p>
+<p class="p8"><span class="s4">                </span><span class="s10">let</span><span class="s4"> csv = </span><span class="s1">"Name,Class,Outcome,Date,Q1,Q2,Q3,Q4,Q5\n"</span><span class="s4">;</span></p>
+<p class="p5"><span class="s1">                classRecords.forEach(r =&gt; {</span></p>
+<p class="p5"><span class="s1">                    csv += </span><span class="s9">`"</span><span class="s1">${r.name}</span><span class="s9">","</span><span class="s1">${r.</span><span class="s10">class</span><span class="s1">}</span><span class="s9">","</span><span class="s1">${r.outcome}</span><span class="s9">","</span><span class="s1">${r.date}</span><span class="s9">","</span><span class="s1">${r.responses[</span><span class="s12">0</span><span class="s1">]}</span><span class="s9">","</span><span class="s1">${r.responses[</span><span class="s12">1</span><span class="s1">]}</span><span class="s9">","</span><span class="s1">${r.responses[</span><span class="s12">2</span><span class="s1">]}</span><span class="s9">","</span><span class="s1">${r.responses[</span><span class="s12">3</span><span class="s1">]}</span><span class="s9">","</span><span class="s1">${r.responses[</span><span class="s12">4</span><span class="s1">]}</span><span class="s9">"\n`</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">                });</span></p>
+<p class="p5"><span class="s1">                </span><span class="s10">const</span><span class="s1"> blob = </span><span class="s10">new</span><span class="s1"> </span><span class="s11">Blob</span><span class="s1">([csv], { type: </span><span class="s9">'text/csv'</span><span class="s1"> });</span></p>
+<p class="p5"><span class="s1">                </span><span class="s10">const</span><span class="s1"> url = window.</span><span class="s11">URL</span><span class="s1">.createObjectURL(blob);</span></p>
+<p class="p5"><span class="s1">                </span><span class="s10">const</span><span class="s1"> a = document.createElement(</span><span class="s9">'a'</span><span class="s1">);</span></p>
+<p class="p5"><span class="s1">                a.href = url;</span></p>
+<p class="p5"><span class="s1">                a.download = </span><span class="s9">`Chemistry_Quiz_Data_</span><span class="s1">${</span><span class="s10">new</span><span class="s1"> </span><span class="s11">Date</span><span class="s1">().toISOString().split(</span><span class="s9">'T'</span><span class="s1">)[</span><span class="s12">0</span><span class="s1">]}</span><span class="s9">.csv`</span><span class="s1">;</span></p>
+<p class="p5"><span class="s1">                a.click();</span></p>
+<p class="p5"><span class="s1">            };</span></p>
+<p class="p5"><span class="s1">        } </span><span class="s10">else</span><span class="s1"> {</span></p>
+<p class="p7"><span class="s4">            </span><span class="s1">// Error state for preview/standalone</span></p>
+<p class="p5"><span class="s1">            document.body.innerHTML = </span><span class="s9">`</span></p>
+<p class="p8"><span class="s1">                &lt;div style="color: white; text-align: center; padding: 40px; max-width: 400px; margin: auto;"&gt;</span></p>
+<p class="p8"><span class="s1">                    &lt;div style="font-size: 3rem; margin-bottom: 20px;"&gt;⚠️&lt;/div&gt;</span></p>
+<p class="p8"><span class="s1">                    &lt;h3&gt;Configuration Required&lt;/h3&gt;</span></p>
+<p class="p8"><span class="s1">                    &lt;p style="color: #94a3b8; font-size: 0.9rem; margin-top: 10px;"&gt;This quiz needs to be run within the authorized environment to save student data.&lt;/p&gt;</span></p>
+<p class="p8"><span class="s1">                &lt;/div&gt;</span></p>
+<p class="p8"><span class="s1">            `</span><span class="s4">;</span></p>
+<p class="p5"><span class="s1">        }</span></p>
+<p class="p2"><span class="s4">    </span><span class="s3">&lt;/</span><span class="s1">script</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s3">&lt;/</span><span class="s1">body</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s3">&lt;/</span><span class="s1">html</span><span class="s3">&gt;</span></p>
+<p class="p9"><span class="s1"> </span></p>
+</body>
+</html>
